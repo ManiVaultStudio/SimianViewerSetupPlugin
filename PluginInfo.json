@@ -1,0 +1,9 @@
+{
+    "name": "Simian Viewer Setup Plugin",
+    "version": {
+        "plugin": "1.0.0",
+        "core": ["1.5"]
+    },
+    "type": "View",
+    "dependencies": ["Points", "Cluster"]
+}

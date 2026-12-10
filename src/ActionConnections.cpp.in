@@ -1,0 +1,9 @@
+#include <QByteArray>
+
+namespace SimianViewerSetup
+{
+QByteArray actionConnectionsJson()
+{
+    return QByteArrayLiteral(R"SIMIAN_ACTIONS(@SIMIAN_ACTION_CONNECTIONS_JSON@)SIMIAN_ACTIONS");
+}
+} // namespace SimianViewerSetup

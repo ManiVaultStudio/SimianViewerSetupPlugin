@@ -1,0 +1,591 @@
+{
+  "schema_version": 1,
+  "connections": [
+    {
+      "published_from": "DifferentialExpression",
+      "action_type": "TriggerAction",
+      "action": "CalculateDifferentialExpression",
+      "source_action": "",
+      "public_name": "Cluster Differential Expression 1::CalculateDifferentialExpression",
+      "direction": "Connect",
+      "concerned_plugin": "SimianViewerPlugin"
+    },
+    {
+      "published_from": "DifferentialExpression",
+      "action_type": "VariantAction",
+      "action": "TableViewLeftSideInfo",
+      "source_action": "",
+      "public_name": "Cluster Differential Expression 1::TableViewLeftSideInfo",
+      "direction": "Connect",
+      "concerned_plugin": "SimianViewerPlugin"
+    },
+    {
+      "published_from": "DifferentialExpression",
+      "action_type": "VariantAction",
+      "action": "InvokeMethods",
+      "source_action": "",
+      "public_name": "Cluster Differential Expression 1::InvokeMethods",
+      "direction": "Connect",
+      "concerned_plugin": "SimianViewerPlugin"
+    },
+    {
+      "published_from": "DifferentialExpression",
+      "action_type": "DatasetPickerAction",
+      "action": "Cross-species Dataset1",
+      "source_action": "",
+      "public_name": "Cluster Differential Expression 1::Dataset1",
+      "direction": "Connect",
+      "concerned_plugin": "SimianViewerPlugin"
+    },
+    {
+      "published_from": "DifferentialExpression",
+      "action_type": "DatasetPickerAction",
+      "action": "Cross-species Dataset2",
+      "source_action": "",
+      "public_name": "Cluster Differential Expression 1::Dataset2",
+      "direction": "Connect",
+      "concerned_plugin": "SimianViewerPlugin"
+    },
+    {
+      "published_from": "DifferentialExpression",
+      "action_type": "StringAction",
+      "action": "Species1Name",
+      "source_action": "",
+      "public_name": "Cluster Differential Expression 1::DatasetName1",
+      "direction": "Connect",
+      "concerned_plugin": "SimianViewerPlugin"
+    },
+    {
+      "published_from": "DifferentialExpression",
+      "action_type": "StringAction",
+      "action": "Species2Name",
+      "source_action": "",
+      "public_name": "Cluster Differential Expression 1::DatasetName2",
+      "direction": "Connect",
+      "concerned_plugin": "SimianViewerPlugin"
+    },
+    {
+      "published_from": "DifferentialExpression",
+      "action_type": "OptionsAction",
+      "action": "Select cross-species Clusters1",
+      "source_action": "",
+      "public_name": "Cluster Differential Expression 1::SelectClusters1",
+      "direction": "Connect",
+      "concerned_plugin": "SimianViewerPlugin"
+    },
+    {
+      "published_from": "DifferentialExpression",
+      "action_type": "OptionsAction",
+      "action": "Select cross-species Clusters2",
+      "source_action": "",
+      "public_name": "Cluster Differential Expression 1::SelectClusters2",
+      "direction": "Connect",
+      "concerned_plugin": "SimianViewerPlugin"
+    },
+    {
+      "published_from": "DifferentialExpression",
+      "action_type": "StringAction",
+      "action": "Har-Hcondel IntoText",
+      "source_action": "",
+      "public_name": "Cluster Differential Expression 1::IntoText",
+      "direction": "Connect",
+      "concerned_plugin": "SimianViewerPlugin"
+    },
+    {
+      "published_from": "SimianViewer",
+      "action_type": "OptionAction",
+      "action": "Scatterplot color control",
+      "source_action": "",
+      "public_name": "Simian::ScatterplotColorControl",
+      "direction": "Publish",
+      "concerned_plugin": "SimianViewerPlugin"
+    },
+    {
+      "published_from": "SimianViewer",
+      "action_type": "ColorAction",
+      "action": "Selection color",
+      "source_action": "",
+      "public_name": "Simian::SelectionColor",
+      "direction": "Publish",
+      "concerned_plugin": "SimianViewerPlugin"
+    },
+    {
+      "published_from": "SimianViewer",
+      "action_type": "StringAction",
+      "action": "Selected Crossspecies Cluster",
+      "source_action": "",
+      "public_name": "Simian::SelectedCrossspeciesCluster",
+      "direction": "Publish",
+      "concerned_plugin": "SimianViewerPlugin"
+    },
+    {
+      "published_from": "SimianViewer",
+      "action_type": "DatasetPickerAction",
+      "action": "ScatterplotView1Color",
+      "source_action": "",
+      "public_name": "Simian::ScatterplotView1Color",
+      "direction": "Publish",
+      "concerned_plugin": "SimianViewerPlugin"
+    },
+    {
+      "published_from": "SimianViewer",
+      "action_type": "DatasetPickerAction",
+      "action": "ScatterplotView1Position",
+      "source_action": "",
+      "public_name": "Simian::ScatterplotView1Position",
+      "direction": "Publish",
+      "concerned_plugin": "SimianViewerPlugin"
+    },
+    {
+      "published_from": "SimianViewer",
+      "action_type": "DatasetPickerAction",
+      "action": "ScatterplotView2Color",
+      "source_action": "",
+      "public_name": "Simian::ScatterplotView2Color",
+      "direction": "Publish",
+      "concerned_plugin": "SimianViewerPlugin"
+    },
+    {
+      "published_from": "SimianViewer",
+      "action_type": "DatasetPickerAction",
+      "action": "ScatterplotView2Position",
+      "source_action": "",
+      "public_name": "Simian::ScatterplotView2Position",
+      "direction": "Publish",
+      "concerned_plugin": "SimianViewerPlugin"
+    },
+    {
+      "published_from": "SimianViewer",
+      "action_type": "OptionAction",
+      "action": "Neighborhood",
+      "source_action": "",
+      "public_name": "Simian::Neighborhood",
+      "direction": "Publish",
+      "concerned_plugin": "SimianViewerPlugin"
+    },
+    {
+      "published_from": "SimianViewer",
+      "action_type": "ToggleAction",
+      "action": "ParallelBarPluginVisibility",
+      "source_action": "",
+      "public_name": "Simian::ParallelBarsVisibility",
+      "direction": "Publish",
+      "concerned_plugin": "SimianViewerPlugin"
+    },
+    {
+      "published_from": "SimianViewer",
+      "action_type": "DatasetPickerAction",
+      "action": "DE Dataset1",
+      "source_action": "",
+      "public_name": "Simian::DE Dataset1",
+      "direction": "Publish",
+      "concerned_plugin": "SimianViewerPlugin"
+    },
+    {
+      "published_from": "SimianViewer",
+      "action_type": "DatasetPickerAction",
+      "action": "DE Dataset2",
+      "source_action": "",
+      "public_name": "Simian::DE Dataset2",
+      "direction": "Publish",
+      "concerned_plugin": "SimianViewerPlugin"
+    },
+    {
+      "published_from": "SimianViewer",
+      "action_type": "ToggleAction",
+      "action": "PopPyramidPluginVisibility",
+      "source_action": "",
+      "public_name": "Simian::PopPyramidVisibility",
+      "direction": "Publish",
+      "concerned_plugin": "SimianViewerPlugin"
+    },
+    {
+      "published_from": "SimianViewer",
+      "action_type": "ColorAction",
+      "action": "Selection color",
+      "source_action": "",
+      "public_name": "Simian::SelectionColor",
+      "direction": "Connect",
+      "concerned_plugin": "ParallelBars"
+    },
+    {
+      "published_from": "SimianViewer",
+      "action_type": "StringAction",
+      "action": "Selected CrossSpecies Cluster",
+      "source_action": "",
+      "public_name": "Simian::SelectedCrossspeciesCluster",
+      "direction": "Connect",
+      "concerned_plugin": "ParallelBars"
+    },
+    {
+      "published_from": "SimianViewer",
+      "action_type": "OptionAction",
+      "action": "Neighborhood",
+      "source_action": "",
+      "public_name": "Simian::Neighbhorhood",
+      "direction": "Connect",
+      "concerned_plugin": "ParallelBars"
+    },
+    {
+      "published_from": "DifferentialExpression",
+      "action_type": "StringAction",
+      "action": "SelectedID",
+      "source_action": "",
+      "public_name": "Cluster Differential Expression 1::LastSelectedId",
+      "direction": "Connect",
+      "concerned_plugin": "ParallelBars"
+    },
+    {
+      "published_from": "DifferentialExpression",
+      "action_type": "StringAction",
+      "action": "Species1Name",
+      "source_action": "",
+      "public_name": "Cluster Differential Expression 1::DatasetName1",
+      "direction": "Connect",
+      "concerned_plugin": "ParallelBars"
+    },
+    {
+      "published_from": "DifferentialExpression",
+      "action_type": "StringAction",
+      "action": "Species2Name",
+      "source_action": "",
+      "public_name": "Cluster Differential Expression 1::DatasetName2",
+      "direction": "Connect",
+      "concerned_plugin": "ParallelBars"
+    },
+    {
+      "published_from": "SimianViewer",
+      "action_type": "DatasetPickerAction",
+      "action": "DE Dataset1",
+      "source_action": "",
+      "public_name": "Simian::DE Dataset1",
+      "direction": "Connect",
+      "concerned_plugin": "ParallelBars"
+    },
+    {
+      "published_from": "SimianViewer",
+      "action_type": "DatasetPickerAction",
+      "action": "DE Dataset2",
+      "source_action": "",
+      "public_name": "Simian::DE Dataset2",
+      "direction": "Connect",
+      "concerned_plugin": "ParallelBars"
+    },
+    {
+      "published_from": "SimianViewer",
+      "action_type": "ToggleAction",
+      "action": "Visible",
+      "source_action": "",
+      "public_name": "Simian::ParallelBarsVisibility",
+      "direction": "Connect",
+      "concerned_plugin": "ParallelBars"
+    },
+    {
+      "published_from": "SimianViewer",
+      "action_type": "ColorAction",
+      "action": "Selection color",
+      "source_action": "",
+      "public_name": "Simian::SelectionColor",
+      "direction": "Connect",
+      "concerned_plugin": "PopulationPyramid"
+    },
+    {
+      "published_from": "SimianViewer",
+      "action_type": "StringAction",
+      "action": "Selected CrossSpecies Cluster",
+      "source_action": "",
+      "public_name": "Simian::SelectedCrossspeciesCluster",
+      "direction": "Connect",
+      "concerned_plugin": "PopulationPyramid"
+    },
+    {
+      "published_from": "SimianViewer",
+      "action_type": "DatasetPickerAction",
+      "action": "DE Dataset1",
+      "source_action": "",
+      "public_name": "Simian::DE Dataset1",
+      "direction": "Connect",
+      "concerned_plugin": "PopulationPyramid"
+    },
+    {
+      "published_from": "SimianViewer",
+      "action_type": "DatasetPickerAction",
+      "action": "DE Dataset2",
+      "source_action": "",
+      "public_name": "Simian::DE Dataset2",
+      "direction": "Connect",
+      "concerned_plugin": "PopulationPyramid"
+    },
+    {
+      "published_from": "DifferentialExpression",
+      "action_type": "StringAction",
+      "action": "SelectedID",
+      "source_action": "",
+      "public_name": "Cluster Differential Expression 1::LastSelectedId",
+      "direction": "Connect",
+      "concerned_plugin": "PopulationPyramid"
+    },
+    {
+      "published_from": "DifferentialExpression",
+      "action_type": "StringAction",
+      "action": "Species1Name",
+      "source_action": "",
+      "public_name": "Cluster Differential Expression 1::DatasetName1",
+      "direction": "Connect",
+      "concerned_plugin": "PopulationPyramid"
+    },
+    {
+      "published_from": "DifferentialExpression",
+      "action_type": "StringAction",
+      "action": "Species2Name",
+      "source_action": "",
+      "public_name": "Cluster Differential Expression 1::DatasetName2",
+      "direction": "Connect",
+      "concerned_plugin": "PopulationPyramid"
+    },
+    {
+      "published_from": "SimianViewer",
+      "action_type": "ToggleAction",
+      "action": "Visible",
+      "source_action": "",
+      "public_name": "Simian::PopPyramidVisibility",
+      "direction": "Connect",
+      "concerned_plugin": "PopulationPyramid"
+    },
+    {
+      "published_from": "SimianViewer",
+      "action_type": "DatasetPickerAction",
+      "action": "Settings/Datasets/Color",
+      "source_action": "",
+      "public_name": "Simian::ScatterplotView1Color",
+      "direction": "Connect",
+      "concerned_plugin": "Scatterplot1"
+    },
+    {
+      "published_from": "SimianViewer",
+      "action_type": "DatasetPickerAction",
+      "action": "Settings/Datasets/Position",
+      "source_action": "",
+      "public_name": "Simian::ScatterplotView1Position",
+      "direction": "Connect",
+      "concerned_plugin": "Scatterplot1"
+    },
+    {
+      "published_from": "Scatterplot1",
+      "action_type": "ColorAction",
+      "action": "Settings/Coloring/1D Color map/Current color map",
+      "source_action": "",
+      "public_name": "Scatterplot::1DColormap",
+      "direction": "Publish",
+      "concerned_plugin": "Scatterplot1"
+    },
+    {
+      "published_from": "Scatterplot1",
+      "action_type": "ScalarAction",
+      "action": "Settings/Plot/Point/Point Size",
+      "source_action": "",
+      "public_name": "Scatterplot::PointSize",
+      "direction": "Publish",
+      "concerned_plugin": "Scatterplot1"
+    },
+    {
+      "published_from": "Scatterplot1",
+      "action_type": "ScalarAction",
+      "action": "Settings/Plot/Point/Point opacity",
+      "source_action": "",
+      "public_name": "Scatterplot::PointOpacity",
+      "direction": "Publish",
+      "concerned_plugin": "Scatterplot1"
+    },
+    {
+      "published_from": "SimianViewer",
+      "action_type": "OptionsAction",
+      "action": "Scatterplot Expression color control",
+      "source_action": "",
+      "public_name": "Simian::ScatterplotColorControl",
+      "direction": "Connect",
+      "concerned_plugin": "Scatterplot1"
+    },
+    {
+      "published_from": "SimianViewer",
+      "action_type": "ColorAction",
+      "action": "Settings/Selection/Point Selection/Color",
+      "source_action": "",
+      "public_name": "Simian::SelectionColor",
+      "direction": "Connect",
+      "concerned_plugin": "Scatterplot1"
+    },
+    {
+      "published_from": "Scatterplot1",
+      "action_type": "ScalarAction",
+      "action": "Focus Selection",
+      "source_action": "",
+      "public_name": "Scatterplot::FocusSelection",
+      "direction": "Publish",
+      "concerned_plugin": "Scatterplot1"
+    },
+    {
+      "published_from": "Scatterplot1",
+      "action_type": "ScalarAction",
+      "action": "Settings/Selection/Opacity",
+      "source_action": "",
+      "public_name": "Scatterplot::SelectionOpacity",
+      "direction": "Publish",
+      "concerned_plugin": "Scatterplot1"
+    },
+    {
+      "published_from": "SimianViewer",
+      "action_type": "DatasetPickerAction",
+      "action": "Cluster dataset",
+      "source_action": "",
+      "public_name": "Simian::ScatterplotView1Color",
+      "direction": "Publish",
+      "concerned_plugin": "ChartLegend1"
+    },
+    {
+      "published_from": "Scatterplot1",
+      "action_type": "StringAction",
+      "action": "Color map",
+      "source_action": "",
+      "public_name": "Scatterplot::1DColormap",
+      "direction": "Publish",
+      "concerned_plugin": "ChartLegend1"
+    },
+    {
+      "published_from": "SimianViewer",
+      "action_type": "StringAction",
+      "action": "Cluster Selection String",
+      "source_action": "",
+      "public_name": "Simian::SelectedCrossspeciesCluster",
+      "direction": "Publish",
+      "concerned_plugin": "ChartLegend1"
+    },
+    {
+      "published_from": "DifferentialExpression",
+      "action_type": "StringAction",
+      "action": "Chart Title",
+      "source_action": "",
+      "public_name": "Cluster Differential Expression 1::DatasetName1",
+      "direction": "Publish",
+      "concerned_plugin": "ChartLegend1"
+    },
+    {
+      "published_from": "SimianViewer",
+      "action_type": "DatasetPickerAction",
+      "action": "Settings/Datasets/Color",
+      "source_action": "",
+      "public_name": "Simian::ScatterplotView2Color",
+      "direction": "Connect",
+      "concerned_plugin": "Scatterplot2"
+    },
+    {
+      "published_from": "SimianViewer",
+      "action_type": "DatasetPickerAction",
+      "action": "Settings/Datasets/Position",
+      "source_action": "",
+      "public_name": "Simian::ScatterplotView2Position",
+      "direction": "Connect",
+      "concerned_plugin": "Scatterplot2"
+    },
+    {
+      "published_from": "Scatterplot1",
+      "action_type": "ColorAction",
+      "action": "Settings/Coloring/1D Color map/Current color map",
+      "source_action": "",
+      "public_name": "Scatterplot::1DColormap",
+      "direction": "Connect",
+      "concerned_plugin": "Scatterplot2"
+    },
+    {
+      "published_from": "Scatterplot1",
+      "action_type": "ScalarAction",
+      "action": "Settings/Plot/Point/Point Size",
+      "source_action": "",
+      "public_name": "Scatterplot::PointSize",
+      "direction": "Connect",
+      "concerned_plugin": "Scatterplot2"
+    },
+    {
+      "published_from": "Scatterplot1",
+      "action_type": "ScalarAction",
+      "action": "Settings/Plot/Point/Point opacity",
+      "source_action": "",
+      "public_name": "Scatterplot::PointOpacity",
+      "direction": "Connect",
+      "concerned_plugin": "Scatterplot2"
+    },
+    {
+      "published_from": "SimianViewer",
+      "action_type": "OptionsAction",
+      "action": "Scatterplot Expression color control",
+      "source_action": "",
+      "public_name": "Simian::ScatterplotColorControl",
+      "direction": "Connect",
+      "concerned_plugin": "Scatterplot2"
+    },
+    {
+      "published_from": "SimianViewer",
+      "action_type": "ColorAction",
+      "action": "Settings/Selection/Point Selection/Color",
+      "source_action": "",
+      "public_name": "Simian::SelectionColor",
+      "direction": "Connect",
+      "concerned_plugin": "Scatterplot2"
+    },
+    {
+      "published_from": "Scatterplot1",
+      "action_type": "ScalarAction",
+      "action": "Focus Selection",
+      "source_action": "",
+      "public_name": "Scatterplot::FocusSelection",
+      "direction": "Connect",
+      "concerned_plugin": "Scatterplot2"
+    },
+    {
+      "published_from": "Scatterplot1",
+      "action_type": "ScalarAction",
+      "action": "Settings/Selection/Opacity",
+      "source_action": "",
+      "public_name": "Scatterplot::SelectionOpacity",
+      "direction": "Connect",
+      "concerned_plugin": "Scatterplot2"
+    },
+    {
+      "published_from": "SimianViewer",
+      "action_type": "DatasetPickerAction",
+      "action": "Cluster dataset",
+      "source_action": "",
+      "public_name": "Simian::ScatterplotView2Color",
+      "direction": "Connect",
+      "concerned_plugin": "ChartLegend2"
+    },
+    {
+      "published_from": "Scatterplot1",
+      "action_type": "StringAction",
+      "action": "Color map",
+      "source_action": "",
+      "public_name": "Scatterplot::1DColormap",
+      "direction": "Connect",
+      "concerned_plugin": "ChartLegend2"
+    },
+    {
+      "published_from": "SimianViewer",
+      "action_type": "StringAction",
+      "action": "Cluster Selection String",
+      "source_action": "",
+      "public_name": "Simian::SelectedCrossspeciesCluster",
+      "direction": "Connect",
+      "concerned_plugin": "ChartLegend2"
+    },
+    {
+      "published_from": "DifferentialExpression",
+      "action_type": "StringAction",
+      "action": "Chart Title",
+      "source_action": "",
+      "public_name": "Cluster Differential Expression 1::DatasetName2",
+      "direction": "Connect",
+      "concerned_plugin": "ChartLegend2"
+    }
+  ],
+  "schema_version": 1
+}
